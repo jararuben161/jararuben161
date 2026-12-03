@@ -1,8 +1,12 @@
-# Ruben
+# Rubén Jara 
 
-Estudiante de Ingeniería Informática. Busco trabajar como analista de datos: limpiar datos, calcular métricas y explicar con evidencia lo que pasa.
+Estudiante de Ingeniería Informática. Busco mi primera oportunidad profesional como:
 
-Paraguay · TU-EMAIL
+- **Junior Backend Developer** (Python / Node.js): desarrollo de APIs REST, microservicios y autenticación.
+- **Junior Data Analyst**: limpieza, análisis y reporte de datos con Python y SQL.
+- **Junior QA Engineer**: pruebas automatizadas unitarias, de integración y TDD con Pytest
+
+Paraguay · jararuben161@gmail.com
 
 ## Herramientas
 
